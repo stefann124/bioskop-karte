@@ -1,0 +1,10 @@
+0000|A3|21:00|23:32|Srijeda,Petak|Vitez tame|350
+0001|B3|09:00|12:15|Utorak,Cetvrtak,Nedelja|Šindlerova lista|350
+0002|B3|12:00|15:9|Petak|Zelena milja|350
+0003|B1|15:00|17:34|Subota|Pulp Fiction|350
+0004|B3|18:00|20:22|Utorak|Forrest Gump|350
+0005|A2|15:00|17:16|Nedelja|Matrix|350
+0006|A3|15:00|17:58|Ponedeljak,Utorak|Gospodar prstenova: Prstenova družina|350
+0007|A1|21:00|23:44|Nedelja|Blade Runner 2049|350
+0008|A2|15:00|17:58|Srijeda,Cetvrtak|Dobar loš zao|350
+0009|B3|21:00|22:31|Subota|Vitezovi veštica|350

@@ -1,0 +1,6 @@
+A1|Sala1|25|F
+A2|Sala2|20|E
+A3|Sala3|20|E
+B1|Sala4|15|F
+B2|Sala5|15|F
+B3|Sala6|15|E

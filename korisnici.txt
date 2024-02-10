@@ -1,0 +1,10 @@
+stefan|Sifra1|Stefan|Nalcic|prodavac
+aleksa|Sifra2|aleksa|Perovic|menadzer
+labrador|labrador123|Miodrag|Miodragonovic|kupac
+Mare|asdasf123|Marko|Markovic|kupac
+kesor|kesa123|Kesin|Ahramov|kupac
+aleksandar|Sifra123|Aleksa|Peric|prodavac
+Avron|Sifra1234|Avronije|Avravic|prodavac
+Ana|lebac3|Anastasija|Kverdov|kupac
+andre|Volime123|Andrijana|Perunovic|kupac
+darke|opasnojak1|Darko|Perovic|kupac

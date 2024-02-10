@@ -1,0 +1,14 @@
+labrador|0000AA|14.02.2024.|1A|09.02.2024.|kupljena|350|stefan
+labrador|0000AA|14.02.2024.|1B|09.02.2024.|kupljena|350|stefan
+Mare|0009AA|10.02.2024.|3B|07.02.2024.|kupljena|400|stefan
+kesor|0009AB|17.02.2024.|7A|10.02.2024.|kupljena|400|stefan
+kesor|0009AB|17.02.2024.|8A|10.02.2024.|kupljena|400|stefan
+darke|0004AA|13.02.2024.|15A|10.02.2024.|kupljena|300|stefan
+darke|0006AC|13.02.2024.|7C|08.02.2024.|kupljena|300|aleksandar
+darke|0006AC|13.02.2024.|11A|08.02.2024.|kupljena|300|aleksandar
+darke|0006AC|13.02.2024.|15D|08.02.2024.|kupljena|300|aleksandar
+darke|0000AB|21.02.2024.|3D|10.02.2024.|kupljena|350|aleksandar
+Mare|0009AA|10.02.2024.|3D|07.02.2024.|kupljena|400|Avron
+Mare|0009AA|10.02.2024.|3A|07.02.2024.|kupljena|400|Avron
+andre|0000AC|16.02.2024.|3D|10.02.2024.|kupljena|350|Avron
+Ana|0001AC|15.02.2024.|1B|10.02.2024.|kupljena|350|Avron
